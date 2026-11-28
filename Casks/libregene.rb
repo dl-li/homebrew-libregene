@@ -1,6 +1,6 @@
 cask "libregene" do
-  version "0.9.5"
-  sha256 "f549d0d6c1f7457da32de45014a60541546c49c4431637b87c229db1869028da"
+  version "0.9.6"
+  sha256 "c6a4e2a81b94c7ca327f30bd2d138405c038bdb0b2f1afa249d527e786e7c241"
 
   url "https://github.com/dl-li/LibreGene/releases/download/v#{version}/LibreGene_#{version}_aarch64.dmg"
   name "LibreGene"
